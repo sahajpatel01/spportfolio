@@ -1,20 +1,33 @@
 export const projects = [
   {
     "number": "01",
-    "type": "Current involvement · Student club",
+    "type": "Currently working on · Student club",
     "title": "Experimental Flights - Military Drone",
-    "copy": "I’m currently a member of Experimental Flights, a drone-building club.",
-    "image": null,
+    "copy": "I’m a structures team member in Experimental Flights, a student club working on drone design and prototyping.",
+    "image": "./projects/experimental-flights-cover.jpg",
     "metric": "CURRENT",
     "metricLabel": "CLUB INVOLVEMENT",
     "tags": [
       "Student engineering team"
     ],
     "bullets": [
-      "Current member of the Experimental Flights drone-building club."
+      "Contribute to the team’s aircraft structures work as the project develops.",
+      "The gallery shows exterior CAD views and concept renderings."
     ],
-    "gallery": [],
-    "reports": []
+    "gallery": [
+      "./projects/experimental-flights-cover.jpg",
+      "./projects/experimental-flights-side.jpg",
+      "./projects/experimental-flights-oblique.jpg",
+      "./projects/experimental-flights-launch-render.jpg"
+    ],
+    "reports": [],
+    "id": "experimental-flights",
+    "galleryCaptions": [
+      "Aircraft concept rendering",
+      "Exterior CAD view",
+      "Oblique CAD view",
+      "Launch concept rendering"
+    ]
   },
   {
     "number": "02",
@@ -267,7 +280,7 @@ export const projects = [
     "number": "11",
     "title": "Aircraft Modifications",
     "type": "Phoenix Air · Structures internship",
-    "copy": "Fabricated sheet-metal components for Learjet aircraft modifications.",
+    "copy": "Fabricated more than 100 sheet-metal components for Learjet modifications, turning engineering drawings into finished parts that met specified dimensions and tolerances.",
     "metric": "100+",
     "metricLabel": "COMPONENTS FABRICATED",
     "tags": [
@@ -278,15 +291,22 @@ export const projects = [
       "Translated engineering drawings into finished hardware while meeting specified dimensions and tolerances.",
       "Applied design-for-manufacturing and design-for-assembly principles."
     ],
-    "gallery": [],
+    "gallery": [
+      "./projects/aircraft-modifications-stock.jpg",
+      "./projects/aircraft-modifications-workbench.jpg"
+    ],
     "reports": [],
-    "image": null
+    "image": "./projects/aircraft-modifications-stock.jpg",
+    "galleryCaptions": [
+      "Sheet-metal stock for fabrication",
+      "Aircraft fabrication workbench"
+    ]
   },
   {
     "number": "12",
     "title": "Component Modeling",
     "type": "Phoenix Air · Structures internship",
-    "copy": "Created CAD models and checked how new parts fit with existing aircraft equipment.",
+    "copy": "Created more than 75 CAD models of aircraft components and custom hardware. Checking fit in assembly layouts reduced prototype remake time by 30%.",
     "metric": "75+",
     "metricLabel": "CAD MODELS",
     "tags": [
@@ -297,15 +317,20 @@ export const projects = [
       "Used assembly layouts to identify fit issues before prototyping.",
       "Reduced prototype remake time by 30%."
     ],
-    "gallery": [],
+    "gallery": [
+      "./projects/component-modeling-cad.jpg"
+    ],
     "reports": [],
-    "image": null
+    "image": "./projects/component-modeling-cad.jpg",
+    "galleryCaptions": [
+      "Physical component alongside its CAD model"
+    ]
   },
   {
     "number": "13",
     "title": "Corrosion Analysis",
     "type": "Phoenix Air · Structures internship",
-    "copy": "Inspected aircraft components for corrosion and assessed repair or replacement needs.",
+    "copy": "Inspected more than 30 aircraft components for corrosion, documenting the extent of pitting and surface damage to inform repair or replacement decisions.",
     "metric": "30+",
     "metricLabel": "COMPONENTS INSPECTED",
     "tags": [
@@ -316,9 +341,16 @@ export const projects = [
       "Examined exposed aluminum for pitting and surface damage.",
       "Evaluated the extent and severity of damage."
     ],
-    "gallery": [],
+    "gallery": [
+      "./projects/corrosion-analysis-inspection.jpg",
+      "./projects/corrosion-analysis-surface.jpg"
+    ],
     "reports": [],
-    "image": null
+    "image": "./projects/corrosion-analysis-inspection.jpg",
+    "galleryCaptions": [
+      "Marked aircraft surface under inspection",
+      "Close-up of corrosion pitting"
+    ]
   }
 ];
 
