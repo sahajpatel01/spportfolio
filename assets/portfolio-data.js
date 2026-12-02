@@ -1,10 +1,10 @@
 export const projects = [
   {
     "number": "01",
-    "type": "Current involvement · Student club",
+    "type": "Currently working on · Student club",
     "title": "Experimental Flights - Military Drone",
     "copy": "I’m currently a member of Experimental Flights, a drone-building club.",
-    "image": null,
+    "image": "./projects/experimental-flights-cover.jpg",
     "metric": "CURRENT",
     "metricLabel": "CLUB INVOLVEMENT",
     "tags": [
@@ -13,7 +13,11 @@ export const projects = [
     "bullets": [
       "Current member of the Experimental Flights drone-building club."
     ],
-    "gallery": [],
+    "gallery": [
+      "./projects/experimental-flights-cover.jpg",
+      "./projects/experimental-flights-side.jpg",
+      "./projects/experimental-flights-oblique.jpg"
+    ],
     "reports": []
   },
   {
